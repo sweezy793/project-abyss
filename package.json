@@ -1,0 +1,27 @@
+{
+  "name": "abyss",
+  "version": "0.2.1",
+  "description": "Project Abyss single-player browser prototype",
+  "scripts": {
+    "test": "python campaign.py && python failure_check.py",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "python3 -m http.server 3000 --directory dist"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/orbitron": "^5.3.1",
+    "@fontsource/rajdhani": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "lucide": "^1.95.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "private": true
+}
